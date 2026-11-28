@@ -1,60 +1,66 @@
 # DexForensics — Digital Forensics Laboratory
 
-**DexForensics** is a high-performance, browser-based digital forensics simulator designed for blue-team investigation training. It allows analysts to practice DFIR (Digital Forensics and Incident Response) workflows—from artifact hunting and memory analysis to timeline reconstruction and incident reporting—all within a secure, client-side environment.
+**DexForensics** is a browser-based digital-forensics training simulator for practicing blue-team investigation workflows, including artifact hunting, memory and log analysis, timeline reconstruction, and incident reporting.
 
 Part of the **Dex Security Suite**.
 
 ## Key Features
 
 - **Interactive Forensics Lab:** Simulated disk, memory, and log analysis.
-- **Artifact Investigation:** Deep dive into MFT-style file system trees, EVTX-style logs, and memory hits.
-- **Dynamic Training Quests:** In-browser instruction widget with real-time feedback.
-- **Professional Reporting:** Automated Chain of Custody logging and high-contrast, printable forensic reports.
-- **STIX 2.1 Export:** Export findings as industry-standard STIX bundles for integration with THREAT Intel platforms.
-- **YARA-Powered Scanning:** Simulated signature-based malware detection on the evidence set.
-- **100% Client-Side:** No data ever leaves your browser. All analysis is performed locally for privacy and speed.
+- **Artifact Investigation:** Explore MFT-style file-system trees, EVTX-style logs, and memory hits.
+- **Training Quests:** In-browser instructions with interactive feedback.
+- **Reporting:** Chain-of-custody logging and printable forensic reports.
+- **STIX 2.1 Export:** Export investigation findings as STIX bundles.
+- **YARA-Inspired Scanning:** Simulated signature-based malware detection against the training evidence set.
+- **Client-Side Processing:** The training analysis is performed in the browser.
 
-## Tech Stack
+## Technology Stack
 
-- **Framework:** [Next.js 15+](https://nextjs.org/) (App Router)
-- **Logic:** TypeScript
-- **Styling:** Tailwind CSS (Custom Dark Mode)
+- **Framework:** Next.js 15+ (App Router)
+- **Language:** TypeScript
+- **Styling:** Tailwind CSS
 - **Icons:** React Icons
-- **Data Export:** XLSX, JSON (STIX 2.1)
+- **Data Export:** XLSX and JSON (STIX 2.1)
 
 ## Getting Started
 
 ### Prerequisites
 
-- Node.js 18+ 
-- npm / pnpm / yarn
+- Node.js 18+
+- npm, pnpm, or yarn
 
 ### Installation
 
-1. **Clone the repository:**
+1. Clone this repository:
+
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/dexisworking/DexForensics.git
    cd DexForensics
    ```
 
-2. **Install dependencies:**
+2. Install dependencies:
+
    ```bash
    npm install
    ```
 
-3. **Run the development server:**
+3. Start the development server:
+
    ```bash
    npm run dev
    ```
 
-4. **Build for production:**
+4. Open [http://localhost:3000](http://localhost:3000).
+
+5. To create a production build:
+
    ```bash
    npm run build
    ```
 
 ## Branding & Origin
 
-Developed by **Dibyanshu Sekhar** as part of the **Dex Security Suite**. This standalone repository is a decoupled version of the original DexForensics laboratory integrated into the Dex Portfolio.
+Developed by [Dibyanshu Sekhar](https://iamdex.codes) as part of the Dex Security Suite. This standalone repository is a decoupled version of the original DexForensics laboratory.
 
 ## License
 
